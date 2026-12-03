@@ -1,0 +1,14 @@
+command_id: 7E0.0110
+test_cases:
+- expected_values:
+    MAF: 2.06
+  response: 7E804411000CE
+- expected_values:
+    MAF: 3.06
+  response: '7E80441100132'
+- expected_values:
+    MAF: 4.99
+  response: 7E804411001F3
+- expected_values:
+    MAF: 39.87
+  response: 7E80441100F93

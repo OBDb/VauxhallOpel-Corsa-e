@@ -1,0 +1,23 @@
+command_id: 6B4.694.22D810|fc=1
+test_cases:
+- expected_values:
+    CORSA_HVBAT_SOC_RAW: 20.40625
+  response: 6940562D81028D0
+- expected_values:
+    CORSA_HVBAT_SOC_RAW: 20.50391
+  response: 6940562D8102902
+- expected_values:
+    CORSA_HVBAT_SOC_RAW: 20.74219
+  response: 6940562D810297C
+- expected_values:
+    CORSA_HVBAT_SOC_RAW: 20.79297
+  response: 6940562D8102996
+- expected_values:
+    CORSA_HVBAT_SOC_RAW: 20.83398
+  response: 6940562D81029AB
+- expected_values:
+    CORSA_HVBAT_SOC_RAW: 20.94336
+  response: 6940562D81029E3
+- expected_values:
+    CORSA_HVBAT_SOC_RAW: 21.2168
+  response: 6940562D8102A6F

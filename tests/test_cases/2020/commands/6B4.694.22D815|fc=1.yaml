@@ -1,0 +1,23 @@
+command_id: 6B4.694.22D815|fc=1
+test_cases:
+- expected_values:
+    CORSA_HVBAT_VOLT: 375.25
+  response: 6940562D8151774
+- expected_values:
+    CORSA_HVBAT_VOLT: 378.0625
+  response: 6940562D81517A1
+- expected_values:
+    CORSA_HVBAT_VOLT: 378.5625
+  response: 6940562D81517A9
+- expected_values:
+    CORSA_HVBAT_VOLT: 379.3125
+  response: 6940562D81517B5
+- expected_values:
+    CORSA_HVBAT_VOLT: 380.5625
+  response: 6940562D81517C9
+- expected_values:
+    CORSA_HVBAT_VOLT: 380.75
+  response: 6940562D81517CC
+- expected_values:
+    CORSA_HVBAT_VOLT: 381.8125
+  response: 6940562D81517DD

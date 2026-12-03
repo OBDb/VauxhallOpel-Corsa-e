@@ -1,0 +1,29 @@
+command_id: 7E0.012F
+test_cases:
+- expected_values:
+    FLI: 11.37255
+  response: 7E803412F1D
+- expected_values:
+    FLI: 18.03922
+  response: 7E803412F2E
+- expected_values:
+    FLI: 19.60784
+  response: 7E803412F32
+- expected_values:
+    FLI: 20.78431
+  response: 7E803412F35
+- expected_values:
+    FLI: 22.7451
+  response: 7E803412F3A
+- expected_values:
+    FLI: 23.52941
+  response: 7E803412F3C
+- expected_values:
+    FLI: 23.92157
+  response: 7E803412F3D
+- expected_values:
+    FLI: 24.31373
+  response: 7E803412F3E
+- expected_values:
+    FLI: 29.41176
+  response: 7E803412F4B

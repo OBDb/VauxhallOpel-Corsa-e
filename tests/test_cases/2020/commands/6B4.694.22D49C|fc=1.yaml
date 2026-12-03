@@ -1,0 +1,11 @@
+command_id: 6B4.694.22D49C|fc=1
+test_cases:
+- expected_values:
+    CORSA_ODO: 121670
+  response: 6940762D49C076D1800
+- expected_values:
+    CORSA_ODO: 121671
+  response: 6940762D49C076D1C00
+- expected_values:
+    CORSA_ODO: 121672
+  response: 6940762D49C076D2000

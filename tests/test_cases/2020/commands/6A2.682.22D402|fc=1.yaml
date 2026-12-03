@@ -1,0 +1,11 @@
+command_id: 6A2.682.22D402|fc=1
+test_cases:
+- expected_values:
+    CORSA_VSS: 0
+  response: 6820562D4020000
+- expected_values:
+    CORSA_VSS: 43.8125
+  response: 6820562D40215E8
+- expected_values:
+    CORSA_VSS: 58.375
+  response: 6820562D4021D30
