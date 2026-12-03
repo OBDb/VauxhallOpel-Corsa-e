@@ -1,0 +1,23 @@
+command_id: 6B4.694.22D870|fc=1
+test_cases:
+- expected_values:
+    CORSA_HVBAT_MAX_VOLT: 3488
+  response: 6940562D8700DA0
+- expected_values:
+    CORSA_HVBAT_MAX_VOLT: 3514
+  response: 6940562D8700DBA
+- expected_values:
+    CORSA_HVBAT_MAX_VOLT: 3516
+  response: 6940562D8700DBC
+- expected_values:
+    CORSA_HVBAT_MAX_VOLT: 3521
+  response: 6940562D8700DC1
+- expected_values:
+    CORSA_HVBAT_MAX_VOLT: 3530
+  response: 6940562D8700DCA
+- expected_values:
+    CORSA_HVBAT_MAX_VOLT: 3532
+  response: 6940562D8700DCC
+- expected_values:
+    CORSA_HVBAT_MAX_VOLT: 3543
+  response: 6940562D8700DD7

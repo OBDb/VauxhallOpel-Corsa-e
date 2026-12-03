@@ -1,0 +1,32 @@
+command_id: 7E0.0143
+test_cases:
+- expected_values:
+    LOAD_ABS: 10.58824
+  response: 7E8044143001B
+- expected_values:
+    LOAD_ABS: 12.94118
+  response: '7E80441430021'
+- expected_values:
+    LOAD_ABS: 14.90196
+  response: '7E80441430026'
+- expected_values:
+    LOAD_ABS: 17.2549
+  response: 7E8044143002C
+- expected_values:
+    LOAD_ABS: 24.70588
+  response: 7E8044143003F
+- expected_values:
+    LOAD_ABS: 30.19608
+  response: 7E8044143004D
+- expected_values:
+    LOAD_ABS: 41.56863
+  response: 7E8044143006A
+- expected_values:
+    LOAD_ABS: 77.2549
+  response: 7E804414300C5
+- expected_values:
+    LOAD_ABS: 93.72549
+  response: 7E804414300EF
+- expected_values:
+    LOAD_ABS: 112.54902
+  response: 7E8044143011F

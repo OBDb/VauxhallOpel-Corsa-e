@@ -1,0 +1,14 @@
+command_id: 6B4.694.22D865|fc=1
+test_cases:
+- expected_values:
+    CORSA_HVBAT_KWH: 6.35938
+  response: 6940562D8650197
+- expected_values:
+    CORSA_HVBAT_KWH: 6.375
+  response: 6940562D8650198
+- expected_values:
+    CORSA_HVBAT_KWH: 6.39062
+  response: 6940562D8650199
+- expected_values:
+    CORSA_HVBAT_KWH: 6.42188
+  response: 6940562D865019B

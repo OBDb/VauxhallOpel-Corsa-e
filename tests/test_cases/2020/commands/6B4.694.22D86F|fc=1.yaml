@@ -1,0 +1,23 @@
+command_id: 6B4.694.22D86F|fc=1
+test_cases:
+- expected_values:
+    CORSA_HVBAT_MIN_VOLT: 3472
+  response: 6940562D86F0D90
+- expected_values:
+    CORSA_HVBAT_MIN_VOLT: 3494
+  response: 6940562D86F0DA6
+- expected_values:
+    CORSA_HVBAT_MIN_VOLT: 3497
+  response: 6940562D86F0DA9
+- expected_values:
+    CORSA_HVBAT_MIN_VOLT: 3504
+  response: 6940562D86F0DB0
+- expected_values:
+    CORSA_HVBAT_MIN_VOLT: 3515
+  response: 6940562D86F0DBB
+- expected_values:
+    CORSA_HVBAT_MIN_VOLT: 3517
+  response: 6940562D86F0DBD
+- expected_values:
+    CORSA_HVBAT_MIN_VOLT: 3529
+  response: 6940562D86F0DC9

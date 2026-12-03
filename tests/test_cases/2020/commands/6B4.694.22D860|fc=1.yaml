@@ -1,0 +1,5 @@
+command_id: 6B4.694.22D860|fc=1
+test_cases:
+- expected_values:
+    CORSA_HVBAT_SOH: 89.375
+  response: 6940662D860010596

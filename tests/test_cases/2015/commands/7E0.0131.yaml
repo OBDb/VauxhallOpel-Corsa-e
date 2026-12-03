@@ -1,0 +1,17 @@
+command_id: 7E0.0131
+test_cases:
+- expected_values:
+    CLR_DIST: 864
+  response: '7E80441310360'
+- expected_values:
+    CLR_DIST: 884
+  response: '7E80441310374'
+- expected_values:
+    CLR_DIST: 885
+  response: '7E80441310375'
+- expected_values:
+    CLR_DIST: 886
+  response: '7E80441310376'
+- expected_values:
+    CLR_DIST: 887
+  response: '7E80441310377'
